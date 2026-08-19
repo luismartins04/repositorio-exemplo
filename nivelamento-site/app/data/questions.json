@@ -1,0 +1,2464 @@
+{
+  "placement_test": [
+    {
+      "question_id": "a1_reading_gse22_001_reading",
+      "objective_id": "a1_reading_gse22_001",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 22,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 22 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Read the message: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_listening_gse24_002_reading",
+      "objective_id": "a1_listening_gse24_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 24,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 24 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "stimulus": "Read the text: The room is small and bright. There is a desk near the window.",
+        "question": "What is near the window?",
+        "options": {
+          "A": "A desk.",
+          "B": "A car.",
+          "C": "A phone.",
+          "D": "A bag."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_listening_gse29_002_reading",
+      "objective_id": "a1_listening_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 29 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "stimulus": "Read the text: The room is small and bright. There is a desk near the window.",
+        "question": "What is near the window?",
+        "options": {
+          "A": "A desk.",
+          "B": "A car.",
+          "C": "A phone.",
+          "D": "A bag."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse26_004_reading",
+      "objective_id": "a1_speaking_gse26_004",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 26,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 26 / Can ask appropriate questions related to personal information.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "personal_information",
+      "subtheme": "personal information",
+      "question_data": {
+        "stimulus": "Read the profile: My name is Leo. I am from Brazil and I live in London.",
+        "question": "Where is Leo from?",
+        "options": {
+          "A": "Brazil.",
+          "B": "London.",
+          "C": "Canada.",
+          "D": "Spain."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse29_002_reading",
+      "objective_id": "a1_speaking_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 29 / Can describe familiar information related to family and friends.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "family_and_friends",
+      "subtheme": "family and friends",
+      "question_data": {
+        "stimulus": "Read the text: My sister Ana is twenty. She lives with my parents and studies English.",
+        "question": "Who studies English?",
+        "options": {
+          "A": "Ana.",
+          "B": "My father.",
+          "C": "My mother.",
+          "D": "My cousin."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_reading_gse22_001_listening",
+      "objective_id": "a1_reading_gse22_001",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 22,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 22 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Audio transcript: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_listening_gse24_002_listening",
+      "objective_id": "a1_listening_gse24_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 24,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 24 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "stimulus": "Audio transcript: The room is small and bright. There is a desk near the window.",
+        "question": "What is near the window?",
+        "options": {
+          "A": "A desk.",
+          "B": "A car.",
+          "C": "A phone.",
+          "D": "A bag."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_listening_gse29_002_listening",
+      "objective_id": "a1_listening_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 29 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "stimulus": "Audio transcript: The room is small and bright. There is a desk near the window.",
+        "question": "What is near the window?",
+        "options": {
+          "A": "A desk.",
+          "B": "A car.",
+          "C": "A phone.",
+          "D": "A bag."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse26_004_listening",
+      "objective_id": "a1_speaking_gse26_004",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 26,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 26 / Can ask appropriate questions related to personal information.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "personal_information",
+      "subtheme": "personal information",
+      "question_data": {
+        "stimulus": "Audio transcript: My name is Leo. I am from Brazil and I live in London.",
+        "question": "Where is Leo from?",
+        "options": {
+          "A": "Brazil.",
+          "B": "London.",
+          "C": "Canada.",
+          "D": "Spain."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse29_002_listening",
+      "objective_id": "a1_speaking_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 29 / Can describe familiar information related to family and friends.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "family_and_friends",
+      "subtheme": "family and friends",
+      "question_data": {
+        "stimulus": "Audio transcript: My sister Ana is twenty. She lives with my parents and studies English.",
+        "question": "Who studies English?",
+        "options": {
+          "A": "Ana.",
+          "B": "My father.",
+          "C": "My mother.",
+          "D": "My cousin."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a1_reading_gse22_001_writing",
+      "objective_id": "a1_reading_gse22_001",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 22,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 22 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Write a short message to a friend.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to messages. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_listening_gse24_002_writing",
+      "objective_id": "a1_listening_gse24_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 24,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 24 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "prompt": "Write a short description of a person, place, or thing.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to descriptions. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_listening_gse29_002_writing",
+      "objective_id": "a1_listening_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 29 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "prompt": "Write a short description of a person, place, or thing.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to descriptions. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse26_004_writing",
+      "objective_id": "a1_speaking_gse26_004",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 26,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 26 / Can ask appropriate questions related to personal information.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "personal_information",
+      "subtheme": "personal information",
+      "question_data": {
+        "prompt": "Write basic information about yourself.",
+        "expected_criteria": "The answer should show this ability: Can ask appropriate questions related to personal information. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse29_002_writing",
+      "objective_id": "a1_speaking_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 29 / Can describe familiar information related to family and friends.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "family_and_friends",
+      "subtheme": "family and friends",
+      "question_data": {
+        "prompt": "Write about a friend or family member.",
+        "expected_criteria": "The answer should show this ability: Can describe familiar information related to family and friends. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_reading_gse22_001_speaking",
+      "objective_id": "a1_reading_gse22_001",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 22,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 22 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Leave a short voice message for a friend.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to messages. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_listening_gse24_002_speaking",
+      "objective_id": "a1_listening_gse24_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 24,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 24 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "prompt": "Describe a person, place, or thing.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to descriptions. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_listening_gse29_002_speaking",
+      "objective_id": "a1_listening_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 29 / Can understand key information related to descriptions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "descriptions",
+      "subtheme": "descriptions",
+      "question_data": {
+        "prompt": "Describe a person, place, or thing.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to descriptions. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse26_004_speaking",
+      "objective_id": "a1_speaking_gse26_004",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 26,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 26 / Can ask appropriate questions related to personal information.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "personal_information",
+      "subtheme": "personal information",
+      "question_data": {
+        "prompt": "Introduce yourself with basic information.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can ask appropriate questions related to personal information. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a1_speaking_gse29_002_speaking",
+      "objective_id": "a1_speaking_gse29_002",
+      "level": "A1",
+      "gse_band": "22-29",
+      "gse_score": 29,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 29 / Can describe familiar information related to family and friends.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "family_and_friends",
+      "subtheme": "family and friends",
+      "question_data": {
+        "prompt": "Talk about a friend or family member.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can describe familiar information related to family and friends. Use language suitable for A1."
+      }
+    },
+    {
+      "question_id": "a2_reading_gse30_001_reading",
+      "objective_id": "a2_reading_gse30_001",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 30,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 30 / Can understand key information related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "stimulus": "Read the schedule: The class starts at nine and finishes at ten thirty.",
+        "question": "When does the class start?",
+        "options": {
+          "A": "At nine.",
+          "B": "At ten thirty.",
+          "C": "At six.",
+          "D": "At midday."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_listening_gse33_002_reading",
+      "objective_id": "a2_listening_gse33_002",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 33 / Can understand key information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse31_003_reading",
+      "objective_id": "a2_speaking_gse31_003",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 31,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 31 / Can describe familiar information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "stimulus": "Read the directions: Go straight, turn left, and the cafe is next to the bank.",
+        "question": "Where is the cafe?",
+        "options": {
+          "A": "Next to the bank.",
+          "B": "Behind the school.",
+          "C": "In the hotel.",
+          "D": "At the airport."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse33_007_reading",
+      "objective_id": "a2_speaking_gse33_007",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 33 / Can ask appropriate questions related to numbers and prices.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "numbers_and_prices",
+      "subtheme": "numbers and prices",
+      "question_data": {
+        "stimulus": "Read the sign: Coffee is three pounds. Tea is two pounds.",
+        "question": "How much is tea?",
+        "options": {
+          "A": "Two pounds.",
+          "B": "Three pounds.",
+          "C": "Four pounds.",
+          "D": "Five pounds."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse34_018_reading",
+      "objective_id": "a2_speaking_gse34_018",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 34,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 34 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Read the text: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_reading_gse30_001_listening",
+      "objective_id": "a2_reading_gse30_001",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 30,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 30 / Can understand key information related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "stimulus": "Audio transcript: The class starts at nine and finishes at ten thirty.",
+        "question": "When does the class start?",
+        "options": {
+          "A": "At nine.",
+          "B": "At ten thirty.",
+          "C": "At six.",
+          "D": "At midday."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_listening_gse33_002_listening",
+      "objective_id": "a2_listening_gse33_002",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 33 / Can understand key information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse31_003_listening",
+      "objective_id": "a2_speaking_gse31_003",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 31,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 31 / Can describe familiar information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "stimulus": "Audio transcript: Go straight, turn left, and the cafe is next to the bank.",
+        "question": "Where is the cafe?",
+        "options": {
+          "A": "Next to the bank.",
+          "B": "Behind the school.",
+          "C": "In the hotel.",
+          "D": "At the airport."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse33_007_listening",
+      "objective_id": "a2_speaking_gse33_007",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 33 / Can ask appropriate questions related to numbers and prices.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "numbers_and_prices",
+      "subtheme": "numbers and prices",
+      "question_data": {
+        "stimulus": "Audio transcript: Coffee is three pounds. Tea is two pounds.",
+        "question": "How much is tea?",
+        "options": {
+          "A": "Two pounds.",
+          "B": "Three pounds.",
+          "C": "Four pounds.",
+          "D": "Five pounds."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse34_018_listening",
+      "objective_id": "a2_speaking_gse34_018",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 34,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 34 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Audio transcript: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2_reading_gse30_001_writing",
+      "objective_id": "a2_reading_gse30_001",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 30,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 30 / Can understand key information related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "prompt": "Write about your plans for tomorrow.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to time and schedule. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_listening_gse33_002_writing",
+      "objective_id": "a2_listening_gse33_002",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 33 / Can understand key information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to everyday life. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse31_003_writing",
+      "objective_id": "a2_speaking_gse31_003",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 31,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 31 / Can describe familiar information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "prompt": "Write simple directions to a place near you.",
+        "expected_criteria": "The answer should show this ability: Can describe familiar information related to directions. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse33_007_writing",
+      "objective_id": "a2_speaking_gse33_007",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 33 / Can ask appropriate questions related to numbers and prices.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "numbers_and_prices",
+      "subtheme": "numbers and prices",
+      "question_data": {
+        "prompt": "Write simple information with numbers or prices.",
+        "expected_criteria": "The answer should show this ability: Can ask appropriate questions related to numbers and prices. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse34_018_writing",
+      "objective_id": "a2_speaking_gse34_018",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 34,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 34 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Write your opinion about a place you know.",
+        "expected_criteria": "The answer should show this ability: Can give information clearly related to opinions. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_reading_gse30_001_speaking",
+      "objective_id": "a2_reading_gse30_001",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 30,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 30 / Can understand key information related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "prompt": "Talk about your plans for tomorrow.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to time and schedule. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_listening_gse33_002_speaking",
+      "objective_id": "a2_listening_gse33_002",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 33 / Can understand key information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to everyday life. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse31_003_speaking",
+      "objective_id": "a2_speaking_gse31_003",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 31,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 31 / Can describe familiar information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "prompt": "Give simple directions to a place near you.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can describe familiar information related to directions. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse33_007_speaking",
+      "objective_id": "a2_speaking_gse33_007",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 33,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 33 / Can ask appropriate questions related to numbers and prices.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "numbers_and_prices",
+      "subtheme": "numbers and prices",
+      "question_data": {
+        "prompt": "Say simple information with numbers or prices.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can ask appropriate questions related to numbers and prices. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2_speaking_gse34_018_speaking",
+      "objective_id": "a2_speaking_gse34_018",
+      "level": "A2",
+      "gse_band": "30-35",
+      "gse_score": 34,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 34 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Elementary",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Give your opinion about a place you know.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can give information clearly related to opinions. Use language suitable for A2."
+      }
+    },
+    {
+      "question_id": "a2plus_reading_gse36_001_reading",
+      "objective_id": "a2plus_reading_gse36_001",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 36,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 36 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_listening_gse37_008_reading",
+      "objective_id": "a2plus_listening_gse37_008",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 37 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Read the message: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse37_010_reading",
+      "objective_id": "a2plus_speaking_gse37_010",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 37 / Can write appropriate everyday text related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "stimulus": "Read the instructions: Open the app, choose your name, and press start.",
+        "question": "What should you do first?",
+        "options": {
+          "A": "Open the app.",
+          "B": "Press finish.",
+          "C": "Close the door.",
+          "D": "Call a friend."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse40_014_reading",
+      "objective_id": "a2plus_speaking_gse40_014",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 40,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 40 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_writing_gse38_003_reading",
+      "objective_id": "a2plus_writing_gse38_003",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 38,
+      "source_skill": "Writing",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 38 / Can write appropriate everyday text related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Read the message: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_reading_gse36_001_listening",
+      "objective_id": "a2plus_reading_gse36_001",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 36,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 36 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_listening_gse37_008_listening",
+      "objective_id": "a2plus_listening_gse37_008",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 37 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Audio transcript: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse37_010_listening",
+      "objective_id": "a2plus_speaking_gse37_010",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 37 / Can write appropriate everyday text related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "stimulus": "Audio transcript: Open the app, choose your name, and press start.",
+        "question": "What should you do first?",
+        "options": {
+          "A": "Open the app.",
+          "B": "Press finish.",
+          "C": "Close the door.",
+          "D": "Call a friend."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse40_014_listening",
+      "objective_id": "a2plus_speaking_gse40_014",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 40,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 40 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_writing_gse38_003_listening",
+      "objective_id": "a2plus_writing_gse38_003",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 38,
+      "source_skill": "Writing",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 38 / Can write appropriate everyday text related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Audio transcript: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "a2plus_reading_gse36_001_writing",
+      "objective_id": "a2plus_reading_gse36_001",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 36,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 36 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can follow everyday information related to everyday life. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_listening_gse37_008_writing",
+      "objective_id": "a2plus_listening_gse37_008",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 37 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Write a short message to a friend.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to messages. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse37_010_writing",
+      "objective_id": "a2plus_speaking_gse37_010",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 37 / Can write appropriate everyday text related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "prompt": "Write simple instructions for a daily task.",
+        "expected_criteria": "The answer should show this ability: Can write appropriate everyday text related to instructions. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse40_014_writing",
+      "objective_id": "a2plus_speaking_gse40_014",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 40,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 40 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can use everyday English related to everyday life. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_writing_gse38_003_writing",
+      "objective_id": "a2plus_writing_gse38_003",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 38,
+      "source_skill": "Writing",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 38 / Can write appropriate everyday text related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Write a short message to a friend.",
+        "expected_criteria": "The answer should show this ability: Can write appropriate everyday text related to messages. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_reading_gse36_001_speaking",
+      "objective_id": "a2plus_reading_gse36_001",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 36,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 36 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can follow everyday information related to everyday life. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_listening_gse37_008_speaking",
+      "objective_id": "a2plus_listening_gse37_008",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 37 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Leave a short voice message for a friend.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to messages. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse37_010_speaking",
+      "objective_id": "a2plus_speaking_gse37_010",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 37,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 37 / Can write appropriate everyday text related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "prompt": "Give simple instructions for a daily task.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can write appropriate everyday text related to instructions. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_speaking_gse40_014_speaking",
+      "objective_id": "a2plus_speaking_gse40_014",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 40,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 40 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can use everyday English related to everyday life. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "a2plus_writing_gse38_003_speaking",
+      "objective_id": "a2plus_writing_gse38_003",
+      "level": "A2+",
+      "gse_band": "36-42",
+      "gse_score": 38,
+      "source_skill": "Writing",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 38 / Can write appropriate everyday text related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Pre-intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Leave a short voice message for a friend.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can write appropriate everyday text related to messages. Use language suitable for A2+."
+      }
+    },
+    {
+      "question_id": "b1_reading_gse43_001_reading",
+      "objective_id": "b1_reading_gse43_001",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 43,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 43 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_listening_gse46_002_reading",
+      "objective_id": "b1_listening_gse46_002",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 46,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 46 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse45_009_reading",
+      "objective_id": "b1_speaking_gse45_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 45 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Read the text: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse48_009_reading",
+      "objective_id": "b1_speaking_gse48_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 48,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 48 / Can give information clearly related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_writing_gse45_006_reading",
+      "objective_id": "b1_writing_gse45_006",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Writing",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 45 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_reading_gse43_001_listening",
+      "objective_id": "b1_reading_gse43_001",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 43,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 43 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_listening_gse46_002_listening",
+      "objective_id": "b1_listening_gse46_002",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 46,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 46 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse45_009_listening",
+      "objective_id": "b1_speaking_gse45_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 45 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Audio transcript: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse48_009_listening",
+      "objective_id": "b1_speaking_gse48_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 48,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 48 / Can give information clearly related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_writing_gse45_006_listening",
+      "objective_id": "b1_writing_gse45_006",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Writing",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 45 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1_reading_gse43_001_writing",
+      "objective_id": "b1_reading_gse43_001",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 43,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 43 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can infer meaning or information related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_listening_gse46_002_writing",
+      "objective_id": "b1_listening_gse46_002",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 46,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 46 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can follow everyday information related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse45_009_writing",
+      "objective_id": "b1_speaking_gse45_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 45 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Write your opinion about a place you know.",
+        "expected_criteria": "The answer should show this ability: Can give information clearly related to opinions. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse48_009_writing",
+      "objective_id": "b1_speaking_gse48_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 48,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 48 / Can give information clearly related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can give information clearly related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_writing_gse45_006_writing",
+      "objective_id": "b1_writing_gse45_006",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Writing",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 45 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can write appropriate everyday text related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_reading_gse43_001_speaking",
+      "objective_id": "b1_reading_gse43_001",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 43,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 43 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can infer meaning or information related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_listening_gse46_002_speaking",
+      "objective_id": "b1_listening_gse46_002",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 46,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 46 / Can follow everyday information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can follow everyday information related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse45_009_speaking",
+      "objective_id": "b1_speaking_gse45_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 45 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Give your opinion about a place you know.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can give information clearly related to opinions. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_speaking_gse48_009_speaking",
+      "objective_id": "b1_speaking_gse48_009",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 48,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 48 / Can give information clearly related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can give information clearly related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1_writing_gse45_006_speaking",
+      "objective_id": "b1_writing_gse45_006",
+      "level": "B1",
+      "gse_band": "43-50",
+      "gse_score": 45,
+      "source_skill": "Writing",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 45 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can write appropriate everyday text related to everyday life. Use language suitable for B1."
+      }
+    },
+    {
+      "question_id": "b1plus_reading_gse51_001_reading",
+      "objective_id": "b1plus_reading_gse51_001",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 51,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 51 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Read the message: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_listening_gse53_002_reading",
+      "objective_id": "b1plus_listening_gse53_002",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 53 / Can follow everyday information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "stimulus": "Read the directions: Go straight, turn left, and the cafe is next to the bank.",
+        "question": "Where is the cafe?",
+        "options": {
+          "A": "Next to the bank.",
+          "B": "Behind the school.",
+          "C": "In the hotel.",
+          "D": "At the airport."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse53_006_reading",
+      "objective_id": "b1plus_speaking_gse53_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 53 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Read the text: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse56_005_reading",
+      "objective_id": "b1plus_speaking_gse56_005",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 56,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 56 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Read the text: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_writing_gse52_006_reading",
+      "objective_id": "b1plus_writing_gse52_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 52,
+      "source_skill": "Writing",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 52 / Can write appropriate everyday text related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "stimulus": "Read the schedule: The class starts at nine and finishes at ten thirty.",
+        "question": "When does the class start?",
+        "options": {
+          "A": "At nine.",
+          "B": "At ten thirty.",
+          "C": "At six.",
+          "D": "At midday."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_reading_gse51_001_listening",
+      "objective_id": "b1plus_reading_gse51_001",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 51,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 51 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "stimulus": "Audio transcript: Hi Sara, I can meet you at six outside the cinema.",
+        "question": "When can they meet?",
+        "options": {
+          "A": "At six.",
+          "B": "At seven.",
+          "C": "In the morning.",
+          "D": "On Monday morning."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_listening_gse53_002_listening",
+      "objective_id": "b1plus_listening_gse53_002",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 53 / Can follow everyday information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "stimulus": "Audio transcript: Go straight, turn left, and the cafe is next to the bank.",
+        "question": "Where is the cafe?",
+        "options": {
+          "A": "Next to the bank.",
+          "B": "Behind the school.",
+          "C": "In the hotel.",
+          "D": "At the airport."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse53_006_listening",
+      "objective_id": "b1plus_speaking_gse53_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 53 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Audio transcript: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse56_005_listening",
+      "objective_id": "b1plus_speaking_gse56_005",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 56,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 56 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "stimulus": "Audio transcript: I like this cafe because it is quiet, but the food is expensive.",
+        "question": "Why does the speaker like the cafe?",
+        "options": {
+          "A": "It is quiet.",
+          "B": "It is cheap.",
+          "C": "It is new.",
+          "D": "It is far away."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_writing_gse52_006_listening",
+      "objective_id": "b1plus_writing_gse52_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 52,
+      "source_skill": "Writing",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 52 / Can write appropriate everyday text related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "stimulus": "Audio transcript: The class starts at nine and finishes at ten thirty.",
+        "question": "When does the class start?",
+        "options": {
+          "A": "At nine.",
+          "B": "At ten thirty.",
+          "C": "At six.",
+          "D": "At midday."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b1plus_reading_gse51_001_writing",
+      "objective_id": "b1plus_reading_gse51_001",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 51,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 51 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Write a short message to a friend.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to messages. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_listening_gse53_002_writing",
+      "objective_id": "b1plus_listening_gse53_002",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 53 / Can follow everyday information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "prompt": "Write simple directions to a place near you.",
+        "expected_criteria": "The answer should show this ability: Can follow everyday information related to directions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse53_006_writing",
+      "objective_id": "b1plus_speaking_gse53_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 53 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Write your opinion about a place you know.",
+        "expected_criteria": "The answer should show this ability: Can give information clearly related to opinions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse56_005_writing",
+      "objective_id": "b1plus_speaking_gse56_005",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 56,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 56 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Write your opinion about a place you know.",
+        "expected_criteria": "The answer should show this ability: Can give information clearly related to opinions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_writing_gse52_006_writing",
+      "objective_id": "b1plus_writing_gse52_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 52,
+      "source_skill": "Writing",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 52 / Can write appropriate everyday text related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "prompt": "Write about your plans for tomorrow.",
+        "expected_criteria": "The answer should show this ability: Can write appropriate everyday text related to time and schedule. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_reading_gse51_001_speaking",
+      "objective_id": "b1plus_reading_gse51_001",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 51,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 51 / Can understand key information related to messages.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "messages",
+      "subtheme": "messages",
+      "question_data": {
+        "prompt": "Leave a short voice message for a friend.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to messages. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_listening_gse53_002_speaking",
+      "objective_id": "b1plus_listening_gse53_002",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 53 / Can follow everyday information related to directions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "directions",
+      "subtheme": "directions",
+      "question_data": {
+        "prompt": "Give simple directions to a place near you.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can follow everyday information related to directions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse53_006_speaking",
+      "objective_id": "b1plus_speaking_gse53_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 53,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 53 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Give your opinion about a place you know.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can give information clearly related to opinions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_speaking_gse56_005_speaking",
+      "objective_id": "b1plus_speaking_gse56_005",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 56,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 56 / Can give information clearly related to opinions.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "opinions",
+      "subtheme": "opinions",
+      "question_data": {
+        "prompt": "Give your opinion about a place you know.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can give information clearly related to opinions. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b1plus_writing_gse52_006_speaking",
+      "objective_id": "b1plus_writing_gse52_006",
+      "level": "B1+",
+      "gse_band": "51-58",
+      "gse_score": 52,
+      "source_skill": "Writing",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 52 / Can write appropriate everyday text related to time and schedule.",
+      "vocabulary_reference": "English Vocabulary in Use - Intermediate",
+      "theme": "time_and_schedule",
+      "subtheme": "time and schedule",
+      "question_data": {
+        "prompt": "Talk about your plans for tomorrow.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can write appropriate everyday text related to time and schedule. Use language suitable for B1+."
+      }
+    },
+    {
+      "question_id": "b2_reading_gse59_001_reading",
+      "objective_id": "b2_reading_gse59_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 59,
+      "source_skill": "Reading",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 59 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_listening_gse69_001_reading",
+      "objective_id": "b2_listening_gse69_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 69,
+      "source_skill": "Listening",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 69 / Can understand key information related to hobbies.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "hobbies",
+      "subtheme": "hobbies",
+      "question_data": {
+        "stimulus": "Read the text: Tom likes football. He plays every Saturday and watches films at night.",
+        "question": "What does Tom do on Saturdays?",
+        "options": {
+          "A": "He plays football.",
+          "B": "He cooks dinner.",
+          "C": "He studies math.",
+          "D": "He visits a doctor."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse62_010_reading",
+      "objective_id": "b2_speaking_gse62_010",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 62 / Can describe familiar information related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "stimulus": "Read the instructions: Open the app, choose your name, and press start.",
+        "question": "What should you do first?",
+        "options": {
+          "A": "Open the app.",
+          "B": "Press finish.",
+          "C": "Close the door.",
+          "D": "Call a friend."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse72_004_reading",
+      "objective_id": "b2_speaking_gse72_004",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 72,
+      "source_skill": "Speaking",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 72 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_writing_gse62_006_reading",
+      "objective_id": "b2_writing_gse62_006",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Writing",
+      "item_skill": "Reading",
+      "gse_reference": "GSE 62 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Read the text: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_reading_gse59_001_listening",
+      "objective_id": "b2_reading_gse59_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 59,
+      "source_skill": "Reading",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 59 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_listening_gse69_001_listening",
+      "objective_id": "b2_listening_gse69_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 69,
+      "source_skill": "Listening",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 69 / Can understand key information related to hobbies.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "hobbies",
+      "subtheme": "hobbies",
+      "question_data": {
+        "stimulus": "Audio transcript: Tom likes football. He plays every Saturday and watches films at night.",
+        "question": "What does Tom do on Saturdays?",
+        "options": {
+          "A": "He plays football.",
+          "B": "He cooks dinner.",
+          "C": "He studies math.",
+          "D": "He visits a doctor."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse62_010_listening",
+      "objective_id": "b2_speaking_gse62_010",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 62 / Can describe familiar information related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "stimulus": "Audio transcript: Open the app, choose your name, and press start.",
+        "question": "What should you do first?",
+        "options": {
+          "A": "Open the app.",
+          "B": "Press finish.",
+          "C": "Close the door.",
+          "D": "Call a friend."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse72_004_listening",
+      "objective_id": "b2_speaking_gse72_004",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 72,
+      "source_skill": "Speaking",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 72 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_writing_gse62_006_listening",
+      "objective_id": "b2_writing_gse62_006",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Writing",
+      "item_skill": "Listening",
+      "gse_reference": "GSE 62 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "stimulus": "Audio transcript: Maya gets up at seven, has breakfast, and goes to work by bus.",
+        "question": "How does Maya go to work?",
+        "options": {
+          "A": "By bus.",
+          "B": "By plane.",
+          "C": "By boat.",
+          "D": "By bike every day."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "b2_reading_gse59_001_writing",
+      "objective_id": "b2_reading_gse59_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 59,
+      "source_skill": "Reading",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 59 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can infer meaning or information related to everyday life. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_listening_gse69_001_writing",
+      "objective_id": "b2_listening_gse69_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 69,
+      "source_skill": "Listening",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 69 / Can understand key information related to hobbies.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "hobbies",
+      "subtheme": "hobbies",
+      "question_data": {
+        "prompt": "Write about your hobbies or free time.",
+        "expected_criteria": "The answer should show this ability: Can understand key information related to hobbies. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse62_010_writing",
+      "objective_id": "b2_speaking_gse62_010",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 62 / Can describe familiar information related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "prompt": "Write simple instructions for a daily task.",
+        "expected_criteria": "The answer should show this ability: Can describe familiar information related to instructions. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse72_004_writing",
+      "objective_id": "b2_speaking_gse72_004",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 72,
+      "source_skill": "Speaking",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 72 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can use everyday English related to everyday life. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_writing_gse62_006_writing",
+      "objective_id": "b2_writing_gse62_006",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Writing",
+      "item_skill": "Writing",
+      "gse_reference": "GSE 62 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Write about your daily life.",
+        "expected_criteria": "The answer should show this ability: Can write appropriate everyday text related to everyday life. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_reading_gse59_001_speaking",
+      "objective_id": "b2_reading_gse59_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 59,
+      "source_skill": "Reading",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 59 / Can infer meaning or information related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can infer meaning or information related to everyday life. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_listening_gse69_001_speaking",
+      "objective_id": "b2_listening_gse69_001",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 69,
+      "source_skill": "Listening",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 69 / Can understand key information related to hobbies.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "hobbies",
+      "subtheme": "hobbies",
+      "question_data": {
+        "prompt": "Talk about your hobbies or free time.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can understand key information related to hobbies. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse62_010_speaking",
+      "objective_id": "b2_speaking_gse62_010",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 62 / Can describe familiar information related to instructions.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "instructions",
+      "subtheme": "instructions",
+      "question_data": {
+        "prompt": "Give simple instructions for a daily task.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can describe familiar information related to instructions. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_speaking_gse72_004_speaking",
+      "objective_id": "b2_speaking_gse72_004",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 72,
+      "source_skill": "Speaking",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 72 / Can use everyday English related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can use everyday English related to everyday life. Use language suitable for B2."
+      }
+    },
+    {
+      "question_id": "b2_writing_gse62_006_speaking",
+      "objective_id": "b2_writing_gse62_006",
+      "level": "B2",
+      "gse_band": "59-66",
+      "gse_score": 62,
+      "source_skill": "Writing",
+      "item_skill": "Speaking",
+      "gse_reference": "GSE 62 / Can write appropriate everyday text related to everyday life.",
+      "vocabulary_reference": "English Vocabulary in Use - Advanced",
+      "theme": "everyday_life",
+      "subtheme": "everyday life",
+      "question_data": {
+        "prompt": "Talk about your daily life.",
+        "expected_criteria": "The user should speak clearly and show this ability: Can write appropriate everyday text related to everyday life. Use language suitable for B2."
+      }
+    }
+  ]
+}
