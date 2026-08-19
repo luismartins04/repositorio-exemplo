@@ -19,7 +19,8 @@ type Question = {
   theme: string; subtheme: string; question_data: ObjectiveData | ProductiveData;
 };
 type AnswerRecord = {
-  questionId: string; level: Level; skill: Skill; score: number; rawScore: number; result: Result;
+  questionId: string; objectiveId: string; contentSignature: string;
+  level: Level; skill: Skill; score: number; rawScore: number; result: Result;
   theme: string; subtheme: string; errorWords: string[];
   action: "move_up" | "move_down" | "stay" | "stabilize"; note: string;
 };
@@ -53,6 +54,21 @@ function readableTheme(value: string) {
 }
 function hashString(value: string) {
   return [...value].reduce((hash, character) => ((hash * 31) + character.charCodeAt(0)) >>> 0, 0);
+}
+function normalizeQuestionText(value: string) {
+  return value
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/^(audio transcript:|read the text:|read the message:)\s*/i, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+function questionSignature(question: Question) {
+  if (isObjective(question)) {
+    return `${normalizeQuestionText(question.question_data.stimulus)}|${normalizeQuestionText(question.question_data.question)}`;
+  }
+  return normalizeQuestionText(question.question_data.prompt);
 }
 function isObjective(question: Question): question is Question & { question_data: ObjectiveData } {
   return "options" in question.question_data;
@@ -89,11 +105,22 @@ export default function PlacementExperience() {
 
   const currentSkill = skills[skillIndex];
   const usedIds = useMemo(() => new Set(records.map((record) => record.questionId)), [records]);
+  const usedObjectives = useMemo(() => new Set(records.map((record) => record.objectiveId)), [records]);
+  const usedSignatures = useMemo(() => new Set(records.map((record) => record.contentSignature)), [records]);
   const currentQuestion = useMemo(() => {
-    const candidates = bank.filter((question) => question.level === currentLevel && question.item_skill === currentSkill && !usedIds.has(question.question_id));
-    if (candidates.length) return candidates[(sessionSeed + records.length * 17 + hashString(`${currentLevel}-${currentSkill}`)) % candidates.length];
-    return bank.find((question) => question.level === currentLevel && question.item_skill === currentSkill) ?? bank[0];
-  }, [currentLevel, currentSkill, records.length, sessionSeed, usedIds]);
+    const available = bank.filter((question) =>
+      question.item_skill === currentSkill
+      && !usedIds.has(question.question_id)
+      && !usedObjectives.has(question.objective_id)
+      && !usedSignatures.has(questionSignature(question)),
+    );
+    const targetIndex = levels.indexOf(currentLevel);
+    const nearestDistance = Math.min(...available.map((question) => Math.abs(levels.indexOf(question.level) - targetIndex)));
+    const candidates = available.filter((question) => Math.abs(levels.indexOf(question.level) - targetIndex) === nearestDistance);
+    const selected = candidates[(sessionSeed + records.length * 17 + hashString(`${currentLevel}-${currentSkill}`)) % candidates.length];
+    if (!selected) throw new Error("No unique placement questions remain for this session.");
+    return selected;
+  }, [currentLevel, currentSkill, records.length, sessionSeed, usedIds, usedObjectives, usedSignatures]);
   const lastRecord = records.at(-1);
   const report = useMemo(() => buildReport(records, resultLevel, profile), [records, resultLevel, profile]);
 
@@ -146,11 +173,11 @@ export default function PlacementExperience() {
       score = correct ? 1 : 0; rawScore = correct ? 10 : 0; result = correct ? "strong_correct" : "incorrect";
       if (!correct) errorWords = [readableTheme(currentQuestion.subtheme).toLowerCase()];
     } else {
-      const evaluation = evaluateProductiveAnswer(productiveAnswer, currentLevel, currentSkill, currentQuestion.theme);
+      const evaluation = evaluateProductiveAnswer(productiveAnswer, currentQuestion.level, currentSkill, currentQuestion.theme);
       score = evaluation.score / 10; rawScore = evaluation.score; result = evaluation.result; errorWords = evaluation.errorWords;
     }
-    const provisional: AnswerRecord = { questionId: currentQuestion.question_id, level: currentLevel, skill: currentSkill, score, rawScore, result, theme: currentQuestion.theme, subtheme: currentQuestion.subtheme, errorWords, action: "stay", note: "" };
-    const decision = chooseNextAction([...records, provisional], currentLevel, objective ? undefined : rawScore);
+    const provisional: AnswerRecord = { questionId: currentQuestion.question_id, objectiveId: currentQuestion.objective_id, contentSignature: questionSignature(currentQuestion), level: currentQuestion.level, skill: currentSkill, score, rawScore, result, theme: currentQuestion.theme, subtheme: currentQuestion.subtheme, errorWords, action: "stay", note: "" };
+    const decision = chooseNextAction([...records, provisional], currentQuestion.level, objective ? undefined : rawScore);
     const nextRecords = [...records, { ...provisional, action: decision.action, note: decision.note }];
     setRecords(nextRecords); setSelectedOption(""); setProductiveAnswer(""); setFormError(""); setResultLevel(decision.level);
     if (decision.action === "stabilize" || nextRecords.length >= 20) { setScreen("result"); return; }
@@ -176,7 +203,7 @@ export default function PlacementExperience() {
       <div className="test-workspace">
         <aside className="test-sidebar">
           <div className="candidate-block"><span>Candidato</span><strong>{profile.name}</strong><small>Objetivo: {profile.goal}</small></div>
-          <div className="level-panel"><span>Faixa em teste</span><div><strong>{currentLevel}</strong><p>GSE {levelDetails[currentLevel].gse}<br />{levelDetails[currentLevel].label}</p></div></div>
+          <div className="level-panel"><span>Faixa em teste</span><div><strong>{currentQuestion.level}</strong><p>GSE {levelDetails[currentQuestion.level].gse}<br />{levelDetails[currentQuestion.level].label}</p></div></div>
           <nav className="skill-rail" aria-label="Ordem das habilidades"><span className="rail-label">Ciclo atual</span>
             {skills.map((skill, index) => { const { Icon } = skillMeta[skill]; const completed = index < skillIndex; const active = skill === currentSkill;
               return <div className={`rail-item ${active ? "active" : ""} ${completed ? "completed" : ""}`} key={skill}><span>{completed ? <Check size={15} /> : <Icon size={16} />}</span><strong>{skill}</strong>{active && <small>Agora</small>}</div>; })}
